@@ -3,6 +3,7 @@
 ## Action
 
 ### URL
+WebFrame_F0458D45_D13B_686C_419A_0D3E05CA7140.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.266597417936!2d-47.98574122527281!3d-15.842579424142565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a2e1fba57d9b9%3A0x2e65812254c01538!2sResidencial%20Duetto!5e0!3m2!1spt-BR!2sbr!4v1777327057227!5m2!1spt-BR!2sbr
 WebFrame_DBA4BA78_CBFF_D197_41DF_563E7C7475CA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.266597417936!2d-47.98574122527281!3d-15.842579424142565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a2e1fba57d9b9%3A0x2e65812254c01538!2sResidencial%20Duetto!5e0!3m2!1spt-BR!2sbr!4v1777327057227!5m2!1spt-BR!2sbr
 
 ## Media
@@ -29,10 +30,10 @@ panorama_DE33E6B3_CC0D_5EBA_41DA_1567518F0036.label = jogos
 panorama_DE78575F_CC0D_7FE9_4181_879295CA4FE5.label = salão-de-festas
 
 ### Video
-videolevel_F1F31F7F_D11D_281C_41C3_D8F0D051DA6A.posterURL = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_poster_pt.jpg
-videolevel_F1F31F7F_D11D_281C_41C3_D8F0D051DA6A.url = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_pt.mp4
-videolevel_F1F15FC3_D11D_2864_41D8_BD550918C484.posterURL = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_poster_pt.jpg
-videolevel_F1F15FC3_D11D_2864_41D8_BD550918C484.url = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_pt.mp4
+videolevel_F548399A_D127_28E4_41DD_05F1C63181C5.posterURL = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_poster_pt.jpg
+videolevel_F548399A_D127_28E4_41DD_05F1C63181C5.url = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_pt.mp4
+videolevel_F549D9EB_D127_2824_41CA_6ED312D75416.posterURL = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_poster_pt.jpg
+videolevel_F549D9EB_D127_2824_41CA_6ED312D75416.url = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_pt.mp4
 
 ### Video Subtitles
 
@@ -40,10 +41,11 @@ videolevel_F1F15FC3_D11D_2864_41D8_BD550918C484.url = media/video_CA72E43F_D16B_
 
 ### Button
 Button_DB02939C_CBFD_3690_41D7_6CDAA95D7563.label = (X) FECHAR JANELA
+Button_F318E6EB_D13F_5824_41DA_21EBCD9FAB0D.label = (X) FECHAR JANELA
 Button_1FDDCF4A_0C0A_23FD_417A_1C14E098FDFD_mobile.label = COZINHA
 Button_1FDDCF4A_0C0A_23FD_417A_1C14E098FDFD.label = COZINHA
-Button_1FE4B611_0C0A_256F_418E_EA27E66F8360.label = QUARTO
 Button_1FE4B611_0C0A_256F_418E_EA27E66F8360_mobile.label = QUARTO
+Button_1FE4B611_0C0A_256F_418E_EA27E66F8360.label = QUARTO
 Button_03D37B27_0C7A_63B3_41A1_89572D8C8762.label = SALA
 Button_03D37B27_0C7A_63B3_41A1_89572D8C8762_mobile.label = SALA
 Button_1CA392FC_0C0A_2295_41A3_18DEA65FB6AD_mobile.label = SUÍTE
@@ -52,13 +54,13 @@ Button_1EBF3282_0C0A_1D6D_4190_52FC7F8C00A5_mobile.label = WC
 Button_1EBF3282_0C0A_1D6D_4190_52FC7F8C00A5.label = WC SOCIAL
 
 ### Dropdown
-DropDown_D1885856_C9E6_6B38_41D0_DA5ED1DE21DF.label = AMBIENTES DE LAZER
 DropDown_D824C075_C9EA_1BF8_41E1_DB59E99A2167.label = LAZER
 
 ### Image
 Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_mobile.url = skin/Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_mobile_pt.png
 Image_9511127C_9B79_D2C1_41D8_D080B87BFD84.url = skin/Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_pt.png
 Image_DB02A39C_CBFD_3690_41DA_60C470ADD172.url = skin/Image_DB02A39C_CBFD_3690_41DA_60C470ADD172_pt.png
+Image_F318D6EB_D13F_5824_41E6_301D5BDF73BF.url = skin/Image_F318D6EB_D13F_5824_41E6_301D5BDF73BF_pt.png
 
 ### Label
 Label_D1EBE2DB_C9EE_7F28_41B5_B7549E24923D.text = 2 QUARTOS - LAZER COMPLETO
@@ -75,8 +77,8 @@ Label_C5CE0B48_D12F_2864_41C4_9AB69A610820.text = lazer
 Label_DE348D5C_D0E7_281C_41E8_054495245344.text = lazer
 
 ### Multiline Text
-HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.590000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.59vh;font-family:'Otama.ep';"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
-HTMLText_DBA55A78_CBFF_D197_41E5_F65E332087BB.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.6562500000000013vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.66vh;font-family:'Bebas Neue Bold';"><B>Localização</B></SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.5900000000000025vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.59vh;font-family:'Otama.ep';"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+HTMLText_DBA55A78_CBFF_D197_41E5_F65E332087BB.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.6562500000000018vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.66vh;font-family:'Bebas Neue Bold';"><B>Localização</B></SPAN></SPAN></DIV></div>
 HTMLText_C5C9CB47_D12F_286B_41E2_86620B820939.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
 HTMLText_DB66AD75_C9E6_25F8_41D6_BBE405DC1869.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
 
