@@ -1,0 +1,36 @@
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat Bold.woff2") format("woff2");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Montserrat";
+   src: url("fonts/Montserrat-Regular.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Otama.ep";
+   src: url("fonts/Otama-ep.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Gotham";
+   src: url("fonts/Gotham-Bold.woff2") format("woff2"), url("fonts/Gotham-Bold.otf") format("opentype");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Gotham Medium";
+   src: url("fonts/Gotham-Medium.woff2") format("woff2"), url("fonts/Gotham-Medium.otf") format("opentype");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Arial Black";
+   src: url("fonts/Arial Black.woff2") format("woff2");
+   font-weight: normal;
+   font-style: normal;
+}

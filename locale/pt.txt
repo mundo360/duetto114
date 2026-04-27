@@ -1,0 +1,88 @@
+#: locale=pt
+
+## Action
+
+### URL
+WebFrame_DBA4BA78_CBFF_D197_41DF_563E7C7475CA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3838.266597417936!2d-47.98574122527281!3d-15.842579424142565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a2e1fba57d9b9%3A0x2e65812254c01538!2sResidencial%20Duetto!5e0!3m2!1spt-BR!2sbr!4v1777327057227!5m2!1spt-BR!2sbr
+
+## Media
+
+### Title
+panorama_D936C98D_CC05_335C_41E4_0C1306474504.label = AREA-SERVICO
+panorama_D8B5D363_CC0D_57D2_41D3_604FF1070FCE.label = Brinquedoteca
+panorama_DEC18418_CC04_D144_4190_A8BCADF1F26C.label = CORREDOR
+panorama_DECED042_CC04_F1C7_41E2_2FF2ABD8FA01.label = COZINHA-CENTRO
+panorama_DECED9B2_CC04_F347_41C7_DBDE9674DF62.label = COZINHA-FOGÃO
+panorama_DECEC3BB_CC04_D745_41C4_D3B93E26FA2A.label = FACHADA
+video_C010425F_D0E5_381C_41D4_6C6FAAED48DF.label = LAZER-DUETTO(1)
+panorama_DE319F2E_CC0D_2FAD_41B6_59EC3E406E00.label = PISCINA.
+panorama_10CB9D45_35E8_CFF8_41C8_1CE149BDF7F6.label = Piscina
+panorama_DECECDF1_CC04_D2C5_41D0_E2446A6B0C48.label = QUARTO
+panorama_DEC1FB3D_CC07_3742_41DC_3B5E37CE6976.label = QUARTO-VISAO-JANELA
+panorama_DEC15692_CC07_5147_41CD_2DBAD6D7B3C5.label = SALA
+panorama_C7CA2652_D11A_F864_41E7_3D3B6CC2DB18.label = SALA-CENTRO
+panorama_DEC1787A_CC07_71C6_41DA_FAEC84FBE9BB.label = SUITE
+panorama_DEC131C8_CC07_52C2_41CB_8512C5F915A0.label = SUITE-VISTA-JANELA
+video_CA72E43F_D16B_381C_41E9_11F02211A2D5.label = VIDEO-INTERNO-DUETTO
+panorama_DEC12B1B_CC07_5746_41DA_9DBD2E8F58EB.label = WC-SUITE
+panorama_DE33E6B3_CC0D_5EBA_41DA_1567518F0036.label = jogos
+panorama_DE78575F_CC0D_7FE9_4181_879295CA4FE5.label = salão-de-festas
+
+### Video
+videolevel_F1F31F7F_D11D_281C_41C3_D8F0D051DA6A.posterURL = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_poster_pt.jpg
+videolevel_F1F31F7F_D11D_281C_41C3_D8F0D051DA6A.url = media/video_C010425F_D0E5_381C_41D4_6C6FAAED48DF_pt.mp4
+videolevel_F1F15FC3_D11D_2864_41D8_BD550918C484.posterURL = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_poster_pt.jpg
+videolevel_F1F15FC3_D11D_2864_41D8_BD550918C484.url = media/video_CA72E43F_D16B_381C_41E9_11F02211A2D5_pt.mp4
+
+### Video Subtitles
+
+## Skin
+
+### Button
+Button_DB02939C_CBFD_3690_41D7_6CDAA95D7563.label = (X) FECHAR JANELA
+Button_1FDDCF4A_0C0A_23FD_417A_1C14E098FDFD_mobile.label = COZINHA
+Button_1FDDCF4A_0C0A_23FD_417A_1C14E098FDFD.label = COZINHA
+Button_1FE4B611_0C0A_256F_418E_EA27E66F8360.label = QUARTO
+Button_1FE4B611_0C0A_256F_418E_EA27E66F8360_mobile.label = QUARTO
+Button_03D37B27_0C7A_63B3_41A1_89572D8C8762.label = SALA
+Button_03D37B27_0C7A_63B3_41A1_89572D8C8762_mobile.label = SALA
+Button_1CA392FC_0C0A_2295_41A3_18DEA65FB6AD_mobile.label = SUÍTE
+Button_1CA392FC_0C0A_2295_41A3_18DEA65FB6AD.label = SUÍTE
+Button_1EBF3282_0C0A_1D6D_4190_52FC7F8C00A5_mobile.label = WC
+Button_1EBF3282_0C0A_1D6D_4190_52FC7F8C00A5.label = WC SOCIAL
+
+### Dropdown
+DropDown_D1885856_C9E6_6B38_41D0_DA5ED1DE21DF.label = AMBIENTES DE LAZER
+DropDown_D824C075_C9EA_1BF8_41E1_DB59E99A2167.label = LAZER
+
+### Image
+Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_mobile.url = skin/Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_mobile_pt.png
+Image_9511127C_9B79_D2C1_41D8_D080B87BFD84.url = skin/Image_9511127C_9B79_D2C1_41D8_D080B87BFD84_pt.png
+Image_DB02A39C_CBFD_3690_41DA_60C470ADD172.url = skin/Image_DB02A39C_CBFD_3690_41DA_60C470ADD172_pt.png
+
+### Label
+Label_D1EBE2DB_C9EE_7F28_41B5_B7549E24923D.text = 2 QUARTOS - LAZER COMPLETO
+Label_0B130419_16A3_7FB3_41A4_E5F9FA0AC39B_mobile.text = 2 quartos -Lazer Completo
+Label_C5CEEB48_D12F_2864_41E9_10DEC614857E.text = AP
+Label_0A5C65D9_16A5_98B3_41B4_573FE3033A1F.text = DUETTO
+Label_0A5C65D9_16A5_98B3_41B4_573FE3033A1F_mobile.text = Duetto
+Label_C5CE1B48_D12F_2864_41E8_ACFA5B951CA9.text = Info
+Label_C2F092DE_D0E6_F81C_41D1_E2A1B5DA2F2A.text = Info
+Label_C0CDAE9C_D0E5_E81C_4144_CC969BBA5B4C.text = Map
+Label_C5CECB48_D12F_2864_41D9_B6F706CAAF03.text = Map
+Label_C0E8FC76_D0E7_282C_41C9_93FEB2295B8F.text = Vídeo IN
+Label_C5CE0B48_D12F_2864_41C4_9AB69A610820.text = lazer
+Label_DE348D5C_D0E7_281C_41E8_054495245344.text = lazer
+
+### Multiline Text
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.590000000000002vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.59vh;font-family:'Otama.ep';"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+HTMLText_DBA55A78_CBFF_D197_41E5_F65E332087BB.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.6562500000000013vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.66vh;font-family:'Bebas Neue Bold';"><B>Localização</B></SPAN></SPAN></DIV></div>
+HTMLText_C5C9CB47_D12F_286B_41E2_86620B820939.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+HTMLText_DB66AD75_C9E6_25F8_41D6_BBE405DC1869.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Company Name</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>www.loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>info@loremipsum.com</I></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:7px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:7px;font-family:'Oswald Regular';"><I>Tlf.: +11 111 111 111</I></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Residensial-Duetto
